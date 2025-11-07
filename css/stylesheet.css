@@ -1,0 +1,70 @@
+body{
+    background-color: #24353f;
+}
+.container h1{
+    color: #17a2b8;
+    font-size: 2.5rem;
+    padding: 10px;
+    padding-top: 20px;
+}
+.card1{
+    width:65%;
+    height: 60%;
+    background-color: #24353f;
+    border: 3px;
+    box-shadow:10px 10px 20px black;
+}
+.form{
+background-color:transparent !important;
+ color:white !important;
+}
+input::placeholder{
+    color: white !important;
+}
+.buttn{
+
+border-color:  #17a2b8;
+color: #17a2b8;
+}
+.buttn:hover{
+    background-color: #17a2b8;
+    color:white;
+}
+.buttn:hover a {
+    color:white;
+}
+
+.BUTN{
+    background-color: transparent;
+    color:gray;
+} 
+.BUTN a{
+    color:gray;
+}
+.BUTN:hover {
+    background-color: #ffd900 ;
+    color:white;
+}
+.BUTN:hover a{
+color:white;
+}
+h4{
+    color: white;
+}
+.nav{
+    box-shadow: 10px 10px 20px black;
+}
+.card2{
+    height:20%;
+    color:#17a2b8;
+    background-color: transparent;
+    box-shadow: 5px 10px 20px black;
+    margin:auto;
+    margin-top: 15%;
+}
+button a{
+     color:#17a2b8;
+}
+.card2 h1{
+    color:#17a2b8;
+}

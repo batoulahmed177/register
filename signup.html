@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="./css/all.min.css">
+
+    <link rel="stylesheet" href="./css/css/all.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/stylesheet.css">
+    <link rel="stylesheet" href="./media.css">
+
+    </head>
+    <body>
+                <div class="container w-100 m-auto p-5 m-5 ">
+            <div class="card1 m-auto  text-center p-4">
+            <h1>Smart Login System</h1>
+            <input oninput="checkinputs(this)" id="userName" class="form-control  my-3 form text-white" placeholder="Enter your name" type="text">
+<p class="text-danger d-none ">not valid</p>
+
+<input oninput="checkinputs(this)" id="userEmail" class=" form-control my-3 form text-white" placeholder="Enter your email" type="text">
+<p class="text-danger d-none ">not valid</p>
+<input oninput="checkinputs(this)" id="userPassword" class="form-control  my-3 form" placeholder="Enter your password" type="password">  
+<p class="text-danger d-none ">not valid</p>
+
+<div class="d-grid gap-2 pt-3">
+  <button onclick="signup()" class="btn buttn" type="button"><a class="text-decoration-none" href="./index.html"></a>Sign Up</button>
+</div>
+<p class="text-white p-2">Don’t have an account?<a href="./index.html" class="text-decoration-none text-white"> Sign in</a></p>
+</div>
+        </div>
+
+    <script src="../javascript/bootstrap.bundle.min.js"></script>
+    <script src="./javascript/index.js"></script>
+
+    </body>
+</html>

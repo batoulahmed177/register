@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="./css/all.min.css">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/stylesheet.css">
+    <link rel="stylesheet" href="./media.css">
+
+    </head>
+    <body>
+        <div class="container w-100 m-auto p-5 m-5 ">
+            <div class="card1 m-auto h-50 text-center p-4">
+            <h1>Smart Login System</h1>
+<input id="Email" class="form-control my-3 form text-white" placeholder="Enter your email" type="text">
+<input id="Password" class="form-control my-3 form" placeholder="Enter your password" type="password">  
+<div class="text-danger d-none">
+    <p>incorrect email or password</p>
+</div>
+<div id="reemail" class="text-danger d-none">
+    <p>this email is already registed</p>
+</div>
+
+
+<div class="d-grid gap-2 pt-3">
+  <button onclick="login()" class="btn buttn" type="button"><a class="text-decoration-none" href="#">Login</a></button>
+</div>
+<p class="text-white p-2">Don’t have an account?<a href="./signup.html" class="text-decoration-none text-white"> Sign Up</a></p>
+</div>
+        </div>
+
+
+
+
+
+    <script src="./javascript/bootstrap.bundle.min.js"></script>
+    <script src="./javascript/index.js"></script>
+
+    </body>
+</html>
